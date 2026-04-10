@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Reservas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<nav>
+    
+    <h2 class="logo">Delicia del Hogar</h2>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+    </ul>
+</nav>
+    
+<div class="reserva-container">
+    <form class="form-reserva" onsubmit="reservar(event)">
+
+        <input type="text" placeholder="Nombre" required 
+oninvalid="this.setCustomValidity('Por favor ingresa tu nombre')"
+oninput="this.setCustomValidity('')">
+
+<input type="email" placeholder="Correo" required 
+oninvalid="this.setCustomValidity('Por favor ingresa tu correo')"
+oninput="this.setCustomValidity('')">
+
+<input type="date" required 
+oninvalid="this.setCustomValidity('Selecciona una fecha')"
+oninput="this.setCustomValidity('')">
+
+<input type="time" required 
+oninvalid="this.setCustomValidity('Selecciona una hora')"
+oninput="this.setCustomValidity('')">
+    <button onclick="reservar()">Reservar</button>
+    </form>
+</div>
+
+<script src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

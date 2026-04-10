@@ -1,0 +1,530 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") no-repeat center;
+    background-size: cover;
+}
+
+nav {
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+
+nav ul li a:hover {
+    background: gold;
+    color: black;
+}
+
+
+.logo {
+    color: gold;
+    font-weight: bold;
+}
+
+.contenido {
+    text-align: center;
+    margin-top: 140px;
+}
+
+.btn {
+    background: gold;
+    padding: 10px 20px;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.titulo {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    padding: 20px;
+}
+
+.reserva-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.form-reserva {
+    width: 350px;
+    background: rgba(0,0,0,0.8);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.form-reserva input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+.form-reserva button {
+    width: 100%;
+    padding: 10px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+}
+
+.plato {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plato:hover {
+    transform: scale(1.05);
+}
+
+
+.plato img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+.plato p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: gold;
+    font-weight: bold;
+    text-align: center;
+
+    text-shadow: 
+        1px 1px 5px rgba(0,0,0,0.8),
+        0 0 10px rgba(0,0,0,0.6);
+}
+
+.formulario {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    width: 100px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.formulario form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.formulario button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    background: gold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input {
+    width: 100%;
+    padding: 7px;
+    margin: 6px 0;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.mapa {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.mapa iframe {
+    width: 70%;
+    height: 350px;
+    border-radius: 10px;
+}
+
+.formulario h2 {
+    margin-bottom: 20px;
+}
+
+.detalle-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.detalle-img {
+    width: 280px;        
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.detalle-info {
+    max-width: 400px;
+}
+
+.detalle-info h2 {
+    margin-bottom: 10px;
+}
+
+.detalle-info p {
+    margin: 10px 0;
+}
+
+.detalle-box {
+    display: flex;
+    gap: 40px;
+    background: rgba(0,0,0,0.75);
+    padding: 25px;
+    border-radius: 12px;
+    align-items: center;
+    max-width: 800px;
+    margin: 60px auto;
+}
+
+.detalle-img {
+    width: 260px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.detalle-info {
+    color: white;
+    max-width: 400px;
+}
+
+.detalle-info h2 {
+    color: gold;
+}
+
+nav {
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 8px 15px;
+    border: 1px solid gold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: gold;
+    color: black;
+}
+
+.titulo-principal {
+    font-size: 42px;
+    text-align: center;
+    color: gold;
+    margin-top: 120px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.subtitulo {
+    text-align: center;
+    font-size: 18px;
+    color: gold; 
+    margin-top: 10px;
+    
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8); 
+    
+    background: rgba(0,0,0,0.4); 
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 30px;
+    color: gold;
+
+    text-shadow: 3px 3px 8px rgba(0,0,0,0.9);
+
+    background: rgba(0,0,0,0.5);
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 8px;
+
+    margin: 20px auto;
+}
+
+.titulo-seccion {
+    display: block;       
+    width: fit-content;    
+    margin: 20px auto;     
+}
+
+h1, h2, h3 {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.overlay {
+    text-align: center;
+}
+
+.ubicacion-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.ubicacion-box iframe {
+    width: 80%;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+}
+
+.redes {
+    text-align: center;
+    margin-top: 30px;
+    color: white;
+}
+
+.iconos {
+    margin: 15px 0;
+}
+
+.iconos img {
+    width: 40px;
+    margin: 0 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.iconos img:hover {
+    transform: scale(1.2);
+}
+
+.correo {
+    color: gold;
+    text-shadow: 2px 2px 6px black;
+}
+
+/* Codigo de Diseño Responsivo */
+
+@media (max-width: 768px) {
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .plato {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .plato img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    .reserva-form {
+        width: 90%;
+        margin: auto;
+    }
+
+    .detalle-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .detalle-img {
+        width: 90%;
+    }
+
+    .detalle-info {
+        width: 90%;
+    }
+
+    iframe {
+        width: 100%;
+        height: 250px;
+    }
+}
+
+/*Con este se arreglan un poco el diseño y la adaptabilidad*/
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 0;
+        margin: 0;
+    }
+
+    nav {
+        flex-direction: column !important;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column !important;
+        width: 100%;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    nav ul li a {
+        display: block;
+        width: 80%;
+        margin: auto;
+        font-size: 14px;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+        font-size: 18px;
+    }
+
+    .contenido {
+        margin-top: 80px;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .contenido h1 {
+        font-size: 24px;
+    }
+
+    .contenido p {
+        font-size: 14px;
+    }
+
+    .menu {
+        flex-direction: column !important;
+        align-items: center;
+    }
+
+    .plato {
+        width: 90%;
+        max-width: 280px;
+    }
+
+    .plato img {
+        width: 100%;
+        height: auto;
+    }
+
+    .detalle-box {
+        flex-direction: column;
+        text-align: center;
+        width: 90%;
+    }
+
+    .detalle-img {
+        width: 100%;
+    }
+
+    .reserva-form {
+        width: 90%;
+    }
+
+    iframe {
+        width: 100%;
+        height: 200px;
+    }
+}
+
+.menu-btn {
+    display: none;
+    background: gold;
+    border: none;
+    padding: 8px 12px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+}
